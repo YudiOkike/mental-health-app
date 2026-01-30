@@ -87,10 +87,8 @@ The application is configured for deployment on Render:
 
 This project was developed by a collaborative team. We'd like to acknowledge all team members who contributed to this mental health support application.
 
-<!-- Add your team members here -->
-<!-- Example: -->
-<!-- - [Your Name](https://github.com/yourusername) -->
-<!-- - [Team Member Name](https://github.com/teammember) -->
+- [Amarachi Eche](https://github.com/eatyndale)
+- Amaechi Victor
 
 ## Contributing
 
